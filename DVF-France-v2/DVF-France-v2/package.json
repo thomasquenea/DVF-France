@@ -1,0 +1,33 @@
+{
+  "name": "analyse-dvf",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "tsc --noEmit",
+    "typecheck": "tsc --noEmit",
+    "test": "tsc --target es2020 --module commonjs --moduleResolution node --esModuleInterop --skipLibCheck --outDir .test-build src/lib/filters.ts src/lib/stats.ts src/lib/excel.ts && node tests/regression.cjs"
+  },
+  "dependencies": {
+    "@types/leaflet": "^1.9.23",
+    "exceljs": "^4.4.0",
+    "jszip": "^3.10.1",
+    "leaflet": "^1.9.4",
+    "next": "^15.3.3",
+    "papaparse": "^5.4.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/papaparse": "^5.3.14",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "autoprefixer": "^10.4.0",
+    "postcss": "^8.4.0",
+    "tailwindcss": "^3.4.0",
+    "typescript": "^5.0.0"
+  }
+}
